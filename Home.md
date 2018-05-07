@@ -17,97 +17,49 @@ You are Ferris, the loveable Rustacean mascot. You must shoot and kill all other
 
 * Move up, down, left right
 * Shoot bullets (ampersand bullets?)
+* Maybe pick up power-ups (rustups?)
 
 ### Targeted platforms
 
 * Works on Windows
 * Should (?) work on Linux if possible
 
-What sets this project apart?
-    - <Reason #1>
-    - <Reason #2>
-    - <Reason #3>
-    - <Reason #4>
-    - <etc.>
-Core Gameplay Mechanics (Detailed)
-    - <Core Gameplay Mechanic #1>
-        - <Details>
-            /Describe in 2 Paragraphs or less/
-        - <How it works>
-            /Describe in 2 Paragraphs or less/
-    - <Core Gameplay Mechanic #2>
-        - <Details>
-            /Describe in 2 Paragraphs or less/
-        - <How it works>
-            /Describe in 2 Paragraphs or less/
-    - <Core Gameplay Mechanic #3>
-        - <Details>
-            /Describe in 2 Paragraphs or less/
-        - <How it works>
-            /Describe in 2 Paragraphs or less/
-    - <Core Gameplay Mechanic #4>
-        - <Details>
-            /Describe in 2 Paragraphs or less/
-        - <How it works>
-            /Describe in 2 Paragraphs or less/
+## Core Gameplay Mechanics (Detailed)
 
+### Player Movement
 
+The player should be able to move in any direction with instantaneous velocity. Dodging enemies, obstacles and bullets in this genre is done with constant speed, though it may be increased with power-ups. Releasing movement keys should stop the player immediately.
 
+### Player Fire
 
+The player should shoot a steady stream of bullets forward whenever the fire key is depressed. Power-ups may double or triple the stream of bullets. Movement to the side does not affect the side-to-side position of bullets that have already been fired.
 
-Story and Gameplay
+### Enemy Movement
 
-Story (Brief)
+### Enemy Fire
 
-<The Summary or TL;DR version of below>
-Story (Detailed)
+## Story
 
-<Go into as much detail as needs be>
-<Spare no detail>
-<Use Mind Mapping software to get your point across>
-
-Gameplay (Brief)
-<The Summary version of below>
-Gameplay (Detailed)
-<Go into as much detail as needs be>
-<Spare no detail>
-<Combine this with the game mechanics section above>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+(TL;DR version, for artwork and gameplay inspiration)
 
 Assets Needed
 
-- 2D
-    - Textures
-        - Environment Textures
-    - Heightmap data (If applicable)
-        - List required data required - Example: DEM data of the entire UK.
-    - Etc.
-- 3D
-    - Characters List
-        - Character #1
-        - Character #2
-        - Character #3
-        - etc.
-    - Environmental Art Lists
-        - Example #1
-        - Example #2 
-        - Example #3
-        - etc.
-- Sound
-    - Sound List (Ambient)
+* Textures
+  * Player - Crab or crab-themed ship
+  * Enemies - Programming language mascots or programming-themed ships
+    * C
+    * C++
+    * Java
+    * Go
+  * Bullet - Simple ascii characters might be fun, but have to test visibility
+  * Power-up - Rust crates
+  * Background - Generated terrain, maybe with circuit board theme
+* Sounds (retro arcade sounds would be nice)
+  * BGM - Royalty-free spacey, dancy techno music, like http://sampleswap.org/mp3/song.php?id=432
+  * Bullet shoot
+  * Bullet hit
+  * Enemy destroyed
+  * Power-up pickup   - Sound List (Ambient)
         - Outside
             - Level 1
             - Level 2 

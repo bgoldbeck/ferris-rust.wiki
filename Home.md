@@ -51,7 +51,7 @@ The player should shoot a steady stream of bullets forward whenever the fire key
 
 (TL;DR version, for artwork and gameplay inspiration)
 
-Assets Needed
+## Assets
 
 * Textures
   * Player - Crab or crab-themed ship

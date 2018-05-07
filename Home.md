@@ -18,6 +18,7 @@ You are Ferris, the loveable Rustacean mascot. You must shoot and kill all other
 * Move up, down, left right
 * Shoot bullets (ampersand bullets?)
 * Maybe pick up power-ups (rustups?)
+* Fight off coding bugs and defeat the 3 programming language bosses: C, C++ and Java!
 
 ### Targeted platforms
 
@@ -34,9 +35,17 @@ The player should be able to move in any direction with instantaneous velocity. 
 
 The player should shoot a steady stream of bullets forward whenever the fire key is depressed. Power-ups may double or triple the stream of bullets. Movement to the side does not affect the side-to-side position of bullets that have already been fired.
 
-### Enemy Movement
+### Enemies
 
-### Enemy Fire
+* Movement - Basic enemies move in simple, predictable patterns defined by sin/cos or linear motion.
+* Fire - Basic enemies fire slow, steady bullets in the general direction of Ferris.
+* Defeat - Die with one bullet, and have a chance of dropping a powerup for Ferris.
+
+### Boss
+
+* Movement - Bosses move side-to-side slowly across the width of the screen.
+* Fire - Bosses fire a spread of bullets in all directions according to sin/cos and mod'ed patterns that player must dodge.
+* Defeat - Die after a certain number of hits (maybe display health bar somewhere?)
 
 ## Story
 
@@ -54,76 +63,19 @@ Assets Needed
   * Bullet - Simple ascii characters might be fun, but have to test visibility
   * Power-up - Rust crates
   * Background - Generated terrain, maybe with circuit board theme
+* Music - Royalty-free spacey, dancy techno music would sound good
+  * Level music - "Hyperbola" - http://sampleswap.org/mp3/song.php?id=432
+  * Boss fight musci - "Reaktion" - https://sampleswap.org/mp3/song.php?id=5
 * Sounds (retro arcade sounds would be nice)
-  * BGM - Royalty-free spacey, dancy techno music, like http://sampleswap.org/mp3/song.php?id=432
+  * Game start sound 
   * Bullet shoot
   * Bullet hit
-  * Enemy destroyed
-  * Power-up pickup   - Sound List (Ambient)
-        - Outside
-            - Level 1
-            - Level 2 
-            - Level 3
-            - etc.
-        - Inside
-            - Level 1
-            - Level 2
-            - Level 3
-            - etc.
+  * Enemy explosion
+  * Power-up pickup
+  * Player explosion
 
+## Code
 
-- Sound List (Player)
-        - Character Movement Sound List
-            - Example 1
-            - Example 2
-- etc. 
-        - Character Hit / Collision Sound list
-- Example 1
-            - Example 2
-- etc.
-        - Character on Injured / Death sound list
-            - Example 1
-            - Example 2
-            - etc.
+### Game engine
 
-- Code
-    - Character Scripts (Player Pawn/Player Controller)
-    - Ambient Scripts (Runs in the background)
-    - Example
-- NPC Scripts
-    - Example
-    - etc.
-- Animation
-    - Environment Animations 
-        - Example
-        - etc.
-    - Character Animations 
-        - Player
-- Example 
-- etc.
-        - NPC
-            - Example
-            - etc.
-
-
-Schedule
-    - <Object #1>
-        - Time Scale
-            - Milestone 1
-            - Milestone 2
-            - Etc.
-    - <Object #2>
-        - Time Scale
-            - Milestone 1
-            - Milestone 2
-            - Etc.
-    - <Object #3>
-        - Time Scale
-            - Milestone 1
-            - Milestone 2
-            - Etc.
-    - <Object #4>
-        - Time Scale
-            - Milestone 1
-            - Milestone 2
-            - Etc.
+[GGEZ](https://github.com/ggez/ggez) - "Good Game Easily" crate

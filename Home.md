@@ -5,139 +5,23 @@ Game title ideas:
 * Ferris Crustacean's Day Off
 * Ferris Crustacean and the Invasion of the Null Pointers
 
-Overview
+## Overview
 
-Theme / Setting / Genre
-    - <Insert Theme here>
-Core Gameplay Mechanics Brief
-    - You are Ferris, the loveable Rustacean mascot. You must shoot and kill all other programming languages and any bugs they may produce.
-    - <Gameplay Mechanic #2>
-    - <Gameplay Mechanic #3>
-    - <Gameplay Mechanic #4>
-Targeted platforms
-    - <Example Platform #1 Here>
-    - <Example Platform #2 Here>
-    - <Example Platform #3 Here>
+### Genre
 
-Monetization model (Brief/Document) 
-- <Monetization Type> (Premium, Paid Alpha/Beta/Final, Ad Driven, Micro-transactions, Subscription, etc.)
-    - <Link to Monetization Document> 
-(How do you plan to monetize the game?)
+Side-scrolling, or possibly overhead space-shooter. Doesn't necessarily have to be in space.
 
+### Core Gameplay Mechanics Brief
 
+You are Ferris, the loveable Rustacean mascot. You must shoot and kill all other programming languages and any bugs they may produce. You can:
 
+* Move up, down, left right
+* Shoot bullets (ampersand bullets?)
 
+### Targeted platforms
 
-
-
-
-
-
-
-
-
-
-Project Scope 
-    - <Game Time Scale>
-        - Cost? (How much will it cost?)
-- Time Scale (How long will it take to make this game?)
-- <Team Size>
-    - <Core Team>
-        - Team Member name?
-            - What does he/she do?
-            - <Cost to employ them full time or part time>
-        - etc. 
-(List as many core team members as you need to)
-- <Marketing Team>
-        - Team Member name?
-            - What does he/she do?
-            - <Cost to employ them full time or part time>
-        - Etc.
-(List as many marketing team members as you need to)
-    - <Licenses / Hardware / Other Costs>
-    - <Total Costs with breakdown>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Influences (Brief)
-    - <Influence #1>
-        - <Medium> (Television, Games, Literature, Movies, etc.)
-- /Explain why this is an influence in 1 Paragraph or less/
-    - <Influence #2>
-        - <Medium> (Television, Games, Literature, Movies, etc.)
-        - /Explain Why in 1 Paragraph or less/
-- /Explain why this is an influence in 1 Paragraph or less/
-    - <Influence #3>
-        - <Medium> (Television, Games, Literature, Movies, etc.)
-- /Explain why this is an influence in 1 Paragraph or less/
-    - <Influence #4>
-        - <Medium> (Television, Games, Literature, Movies, etc.)
-        - /Explain Why in 1 Paragraph or less/
-- /Explain why this is an influence in 1 Paragraph or less/
-
-The elevator Pitch
-<A one sentence pitch for your game.> 
-Pretend that your were pitching your game to a executive going to the elevator. You have less than 60 Seconds.
-
-Project Description (Brief):
-
-<Two Paragraphs at least>
-<No more than three paragraphs>
-
-
-
-
-
-
-
-Project Description (Detailed)
-
-<Four Paragraphs or more If needs be>
-<No more than six paragraphs>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+* Works on Windows
+* Should (?) work on Linux if possible
 
 What sets this project apart?
     - <Reason #1>

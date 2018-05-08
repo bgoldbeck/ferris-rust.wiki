@@ -65,7 +65,7 @@ The player should shoot a steady stream of bullets forward whenever the fire key
   * Background - Generated terrain, maybe with circuit board theme
 * Music - Royalty-free spacey, dancy techno music would sound good
   * Level music - "Hyperbola" - http://sampleswap.org/mp3/song.php?id=432
-  * Boss fight musci - "Reaktion" - https://sampleswap.org/mp3/song.php?id=5
+  * Boss fight music - "Reaktion" - https://sampleswap.org/mp3/song.php?id=5
 * Sounds (retro arcade sounds would be nice)
   * Game start sound 
   * Bullet shoot

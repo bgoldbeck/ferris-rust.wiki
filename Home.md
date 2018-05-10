@@ -22,6 +22,7 @@ You are Ferris, the loveable Rustacean mascot. You must shoot and kill all other
 
 ### Targeted platforms
 
+
 * Works on Windows
 * Should (?) work on Linux if possible
 
@@ -52,7 +53,7 @@ The player should shoot a steady stream of bullets forward whenever the fire key
 (TL;DR version, for artwork and gameplay inspiration)
 
 ## Assets
-
+Game assets may need to be downloaded from an assets repository if they cannot be packaged by a rust crate.
 * Textures
   * Player - Crab or crab-themed ship
   * Enemies - Programming language mascots or programming-themed ships
@@ -74,7 +75,27 @@ The player should shoot a steady stream of bullets forward whenever the fire key
   * Power-up pickup
   * Player explosion
 
-## Code
+### Roadmap
+#### Week 1
+
+* Research game engine and proper system architecture. 
+* Design folder structures and project layout.
+
+#### Week 2-3
+
+* Design and implement features of the game.
+  * Game entity framework. 
+  * Game system design pattern with menu and runnable states.
+  * Entity spawning, destruction, and AI logic system.
+  * Entity collision detection with bullets and the player.
+  * Player reward system and endgame.
+  * Optional: Boss encounter scenario.
+
+#### Week 4
+
+* Write unit tests to test the main features.
+* Do post-mortem project document.
+ 
 
 ### Game engine
 

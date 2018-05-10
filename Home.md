@@ -75,7 +75,7 @@ Game assets may need to be downloaded from an assets repository if they cannot b
   * Power-up pickup
   * Player explosion
 
-### Roadmap
+## Roadmap
 #### Week 1
 
 * Research game engine and proper system architecture. 

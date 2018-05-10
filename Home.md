@@ -96,7 +96,3 @@ Game assets may need to be downloaded from an assets repository if they cannot b
 * Write unit tests to test the main features.
 * Do post-mortem project document.
  
-
-### Game engine
-
-[GGEZ](https://github.com/ggez/ggez) - "Good Game Easily" crate

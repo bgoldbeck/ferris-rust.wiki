@@ -28,6 +28,10 @@ You are Ferris, the loveable Rustacean mascot. You must shoot and kill all other
 
 ## Core Gameplay Mechanics (Detailed)
 
+### Player Health
+
+The player will start up with 5 shield. After the shield depletes, they permanently die.
+
 ### Player Movement
 
 The player should be able to move in any direction with instantaneous velocity. Dodging enemies, obstacles and bullets in this genre is done with constant speed, though it may be increased with power-ups. Releasing movement keys should stop the player immediately.
